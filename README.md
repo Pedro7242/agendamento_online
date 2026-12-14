@@ -13,8 +13,7 @@ API RESTful desenvolvida em **Node.js**, **Express**, **TypeScript** e **Sequeli
 
 ## Tecnologias Utilizadas
 
-- **Runtime:** Node.js (`>= 20.19`)
-- **Framework Web:** Express 5
+ Express 5
 - **Linguagem:** TypeScript
 - **ORM:** Sequelize
 - **Banco de Dados:** PostgreSQL (hospedado no **Neon**)

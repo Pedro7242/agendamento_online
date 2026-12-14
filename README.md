@@ -14,17 +14,7 @@ API desenvolvida para sistema de agendamento online de profissionais autônomos,
    ```bash
    npm install
    ```
-2. Renomeie `.env.example` para `.env` e preencha a `DATABASE_URL` do seu banco **Neon** e o `JWT_SECRET`.
-3. Inicie o servidor:
-   ```bash
-   npm run dev
-   ```
 
-## Deploy na Vercel
-1. Suba este projeto para o seu repositório GitHub.
-2. Importe o repositório na **Vercel**.
-3. Adicione as variáveis de ambiente `DATABASE_URL` e `JWT_SECRET` nas configurações do projeto na Vercel.
-4. Faça o Deploy.
 
 ## Equipe:
 -Pedro Alberto

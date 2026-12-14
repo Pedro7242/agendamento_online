@@ -61,3 +61,4 @@ JWT_SECRET=sua_chave_secreta_aqui
 ```bash
 npm run dev
 ```
+Depois so usar o `http://localhost:3000/api`

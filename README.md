@@ -25,3 +25,8 @@ API desenvolvida para sistema de agendamento online de profissionais autônomos,
 2. Importe o repositório na **Vercel**.
 3. Adicione as variáveis de ambiente `DATABASE_URL` e `JWT_SECRET` nas configurações do projeto na Vercel.
 4. Faça o Deploy.
+
+## Equipe:
+-Pedro Alberto
+-Guilherme Hernandez
+-João Gabriel

@@ -41,18 +41,14 @@ O banco de dados possui **5 entidades** relacionadas entre si:
 
 ## Como Executar o Projeto Localmente
 
-### 1. Pré-requisitos
-- [Node.js](https://nodejs.org/) (versão 20 ou superior) instalado.
-- Uma instância de banco PostgreSQL criada no [Neon](https://neon.tech).
-
-### 2. Clonar o Repositório e Instalar Dependências
+### 1. Clonar o Repositório e Instalar Dependências
 ```bash
 git clone [https://github.com/Pedro7242/agendamento_online.git](https://github.com/Pedro7242/agendamento_online.git)
 cd agendamento_online
 npm install
 ```
 
-### 3. Configurar as Variáveis de Ambiente
+### 2. Configurar as Variáveis de Ambiente
 Renomeie o arquivo `.env.example` para `.env` na raiz do projeto e preencha com a sua *Connection String* do Neon:
 
 ```env
@@ -61,7 +57,7 @@ PORT=3000
 JWT_SECRET=sua_chave_secreta_aqui
 ```
 
-### 4. Iniciar o Servidor
+### 3. Iniciar o Servidor
 ```bash
 npm run dev
 ```
